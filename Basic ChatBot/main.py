@@ -3,7 +3,7 @@ from langchain_core.messages import HumanMessage, AIMessage, SystemMessage
 import json
 from pathlib import Path
 
-llm = ChatOllama( model= "llama3.2:1b", temperature=0)
+llm = ChatOllama( model= "free01/gemma4:e4b ", temperature=0)
 
 history_file = Path(__file__).with_name("conversation_history.json") 
 
